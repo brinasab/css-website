@@ -218,14 +218,14 @@ Sabrina Nardin, Fall 2026
 <li>Deep-dive into R Markdown</li>
 <li>Using Git and GitHub with the command line</li>
 </ol></li>
-<li>Exam 2 Review</li>
+<li>Exam 2 Questions + HW4 Review</li>
 </ol>
 </div>
 <!--
 ### Slides are in progress and will be updated before class.
 ::: {.content-hidden}
 -->
-<p><span style="font-size: 0.8em; color: #666;"> <em>Slides last updated on <strong>November 17, 2026</strong>. Slides authored by Sabrina Nardin. AI used to polish slides style and fix typos.</em> </span></p>
+<p><span style="font-size: 0.8em; color: #666;"> <em>Slides last updated on <strong>November 30, 2026</strong>. Slides authored by Sabrina Nardin. AI used to polish slides style and fix typos.</em> </span></p>
 </section>
 
 <section>
@@ -235,7 +235,9 @@ Sabrina Nardin, Fall 2026
 </section>
 <section id="main-idea-reproducibilty" class="slide level2 center">
 <h2>Main Idea: Reproducibilty</h2>
-<h3 id="reproducibility-means-that-you-or-anyone-else-can-re-run-your-analysis-from-scratch-and-get-the-same-results">Reproducibility means that you, or anyone else, can re-run your analysis from scratch and get the same results!</h3>
+<blockquote>
+<p>Reproducibility means that you, or anyone else, can re-run your analysis from scratch and get the same results</p>
+</blockquote>
 </section>
 <section id="main-idea-reproducibilty-1" class="slide level2 center">
 <h2>Main Idea: Reproducibilty</h2>
@@ -261,9 +263,9 @@ Sabrina Nardin, Fall 2026
 <p>When you run an R session, your <strong>workspace</strong> includes everything created during that session:</p>
 <ul>
 <li>packages you loaded with <code>library()</code></li>
-<li>all user-created objects (data, vectors, functions, models, …)</li>
+<li>all user-created objects (data, vectors, functions, etc.)</li>
 </ul>
-<p>By default, R offers to <em>save</em> this workspace when you quit and <em>restore</em> it when you return. This is convenient in the short run, but not in the long run.</p>
+<p>By default, R offers to <em>save</em> this workspace when you quit and to <em>restore</em> it when you return. This is convenient in the short run, but not in the long run.</p>
 </section>
 <section id="tip-1-how" class="slide level2 center">
 <h2>Tip 1: How?</h2>
@@ -292,11 +294,11 @@ You can also run `usethis::use_blank_slate()` to apply these settings for you.
 </section>
 <section id="tip-2-use-a-project-based-workflow-and-relative-paths" class="slide level2 center">
 <h2>Tip 2: Use a project-based workflow and relative paths</h2>
-<p>In this class, we use a project-based workflow <strong>by creating an <code>.Rproj</code> file in every repo!</strong> Value of this approach:</p>
+<p>In this class, we use a project-based workflow <strong>by creating an <code>.Rproj</code> file in every repo</strong>. Advantages:</p>
 <ul>
-<li>keeps all files for one project together in one folder</li>
+<li>keeps all files for one project together, in one folder</li>
 <li>sets the working directory automatically, so <strong>relative paths just work</strong></li>
-<li>lets you switch between projects (or open several) without confusion</li>
+<li>lets you switch between projects or open several, simply by clicking on the <code>.Rproj</code> file</li>
 </ul>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -307,19 +309,23 @@ You can also run `usethis::use_blank_slate()` to apply these settings for you.
 <p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p>If you complete HW5, remember to create <code>.Rproj</code> file in your repo: see <a href="https://brinasab.github.io/css-website-summer/lectures/10-slides.html#/rstudio-projects-make-using-relative-file-paths-easier">these slides from Lecture 10</a>.</p>
+<p>For HW5, remember to create <code>.Rproj</code> file in your repo. See <a href="https://brinasab.github.io/css-website-summer/lectures/10-slides.html#/rstudio-projects-make-using-relative-file-paths-easier">Lecture 10 slides</a> for more.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="tip-2-use-a-project-based-workflow-and-relative-paths-1" class="slide level2 center">
 <h2>Tip 2: Use a project-based workflow and relative paths</h2>
-<p><strong>Avoid this pattern:</strong></p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a></a><span class="co"># fragile: works only on this computer, only today</span></span>
-<span id="cb1-2"><a></a><span class="fu">setwd</span>(<span class="st">"/Users/sabrina/Documents/css/hw5/data"</span>)</span>
-<span id="cb1-3"><a></a>df <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"survey.csv"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<p>An absolute path or a path hard-wired like this example will not work on anyone else’s computer, or on yours a year from now.</p>
-<p>Rely on the project root using the <code>.Rproj</code> folders. For more tips, explore the <a href="https://here.r-lib.org/"><code>here</code> package</a> builds paths from the top-level project folder, no matter which script or subfolder you are in.</p>
+<p><strong>Avoid this habit:</strong></p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a></a><span class="fu">setwd</span>(<span class="st">"/Users/sabrina/Documents/css/hw5/data"</span>)</span>
+<span id="cb1-2"><a></a>df <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"survey.csv"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>An absolute path or a path hard-wired like in this example WILL NOT work on anyone else’s computer, or on yours if you move things around!</p>
+<p>Rely on the project root using the <code>.Rproj</code> folders instead,</p>
+</section>
+<section id="tip-2-use-a-project-based-workflow-and-relative-paths-2" class="slide level2 center">
+<h2>Tip 2: Use a project-based workflow and relative paths</h2>
+<p>For more advanced options:</p>
+<p>Explore <a href="https://here.r-lib.org/"><code>here</code> package</a> to build paths from the top-level project folder, no matter which script or subfolder you are in.</p>
 <!--
 ```r
 # robust: relative to the .Rproj folder, works anywhere
@@ -330,34 +336,42 @@ df <- read_csv(here("data", "survey.csv"))
 </section>
 <section id="tip-3-treat-raw-data-as-read-only" class="slide level2 center">
 <h2>Tip 3: Treat raw data as read-only</h2>
-<p>Your raw data files are your starting point: never edit them by hand, and never let a script overwrite them.</p>
+<p><strong>Your raw data files are your starting point: never edit them by hand, and never let a script overwrite them.</strong></p>
 <ul>
-<li>keep raw files in their own folder (e.g., <code>data/raw/</code>) and treat it as untouchable</li>
+<li>keep raw files in their own folder (e.g., <code>data/raw/</code>)</li>
 <li>do all cleaning <strong>in a script</strong>, so every change is recorded and repeatable</li>
 <li>save cleaned/processed versions to a separate folder (e.g., <code>data/processed/</code>)</li>
 </ul>
+</section>
+<section id="tip-3-treat-raw-data-as-read-only-1" class="slide level2 center">
+<h2>Tip 3: Treat raw data as read-only</h2>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Test</strong></p>
+<p><strong>Reproduciblity Test</strong></p>
 </div>
 <div class="callout-content">
-<p>If you deleted everything in <code>data/processed/</code>, could you regenerate it by re-running your scripts on the raw data? If yes, your pipeline is reproducible. See Wilson et al.&nbsp;(2017), <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"><em>Good Enough Practices in Scientific Computing</em></a></p>
+<p>If you deleted everything in <code>data/processed/</code>, could you regenerate it by re-running your scripts on the raw data? If yes, your pipeline is reproducible.</p>
+<p>See Wilson et al.&nbsp;(2017), <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"><em>Good Enough Practices in Scientific Computing</em></a> for more tips.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="tip-4-build-debugging-skills" class="slide level2 center">
 <h2>Tip 4: Build debugging skills</h2>
-<h4 id="what-debugging-tips-have-you-learned-so-far-from-working-in-r">What debugging tips have you learned so far from working in R?</h4>
-<p>Please share your answer <a href="https://docs.google.com/document/d/1MW33dXvphyRLD08EluOZJGEa-cUK6p-I9uF9IGcX-S8/edit?usp=sharing">here</a></p>
+<p><strong>What debugging tips have you learned so far from working in R?</strong></p>
+<p>Please share them <a href="https://docs.google.com/document/d/1MW33dXvphyRLD08EluOZJGEa-cUK6p-I9uF9IGcX-S8/edit?usp=sharing">here</a></p>
 </section>
 <section id="tip-4-build-debugging-skills-1" class="slide level2 center">
 <h2>Tip 4: Build debugging skills</h2>
-<p>We can think about degugging as a process…</p>
+<p>We can think about degugging as a process in steps: realize that you have a bug, find it, and fix it!</p>
+<p>For more see <a href="https://rstats.wtf/debugging-r">“Debugging R code”</a> from <em>What They Forgot to Teach You About R</em></p>
+</section>
+<section id="tip-4-build-debugging-skills-2" class="slide level2 center">
+<h2>Tip 4: Build debugging skills</h2>
 <h4 id="step-1.-realize-that-you-have-a-bug">Step 1. Realize that you have a bug:</h4>
 <ul>
 <li>a bug can be syntactic (like a typo)</li>
@@ -367,7 +381,7 @@ df <- read_csv(here("data", "survey.csv"))
 We all encounter both types of bugs. Fixing the latter requires time and experience, but we can address syntactic bugs faster by improving our coding style!
 -->
 </section>
-<section id="tip-4-build-debugging-skills-2" class="slide level2 center">
+<section id="tip-4-build-debugging-skills-3" class="slide level2 center">
 <h2>Tip 4: Build debugging skills</h2>
 <h4 id="step-2.-figure-out-where-it-is">Step 2. Figure out where it is:</h4>
 <ul>
@@ -381,7 +395,6 @@ We all encounter both types of bugs. Fixing the latter requires time and experie
 </ul>
 <h4 id="step-3.-fix-it">Step 3. Fix it!</h4>
 <p>Then re-run the <em>whole</em> script in a fresh session to confirm</p>
-<p>More in <a href="https://rstats.wtf/debugging-r">“Debugging R code”</a> from <em>What They Forgot to Teach You About R</em></p>
 </section>
 <section id="tip-5-read-and-understand-what-r-tells-you" class="slide level2 center">
 <h2>Tip 5: Read and understand what R tells you</h2>
@@ -428,11 +441,11 @@ ggplot(diamonds, aes(carat, price)) +
 </section>
 <section id="tip-6-restart-r-often-session-restart-r" class="slide level2 center">
 <h2>Tip 6: Restart R often (Session → Restart R)</h2>
-<p>Stuck with a bug, but you’re 100% sure the code is correct? Restart R:</p>
+<p><strong>Stuck with a bug, but you’re 100% sure the code is correct? Try restarting R!</strong></p>
 <ul>
 <li>More reliable than <code>rm(list = ls())</code> or the broom icon. Those only delete user objects; packages you loaded, options you changed, and other session state all survive invisibly</li>
-<li>restarting keeps RStudio open but clears everything underneath, giving you a truly clean session</li>
-<li>if your script still works after a restart, run top to bottom, that’s evidence it is reproducible</li>
+<li>It keeps RStudio open but clears everything underneath, giving you a truly clean session</li>
+<li>If your script still works after a restart, run top to bottom rather than line by line</li>
 </ul>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -463,8 +476,8 @@ ggplot(diamonds, aes(carat, price)) +
 <span id="cb5-4"><a></a><span class="cf">else</span> {</span>
 <span id="cb5-5"><a></a>  x <span class="ot">&lt;-</span><span class="st">"Too high"</span>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
-<section id="recap-habits-for-reproducible-work" class="slide level2 center">
-<h2>Recap: habits for reproducible work</h2>
+<section id="recap-key-habits-for-reproducible-work" class="slide level2 center">
+<h2>Recap: Key Habits for Reproducible Work</h2>
 <ol type="1">
 <li>Start every session with a <strong>clean, empty workspace</strong></li>
 <li>Use a <strong>project-based</strong> workflow (<code>.Rproj</code> in every repo)</li>
@@ -474,22 +487,24 @@ ggplot(diamonds, aes(carat, price)) +
 <li><strong>Restart R</strong> often</li>
 <li><strong>Auto-format</strong> your code</li>
 </ol>
+<div title="Final Test">
 <div class="callout callout-important callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Important</strong></p>
+<p><strong>Final Test</strong></p>
 </div>
 <div class="callout-content">
-<p><strong>FINAL TEST: Close R, reopen the project, run your script top to bottom. Does it work?</strong></p>
+<p>Close R, reopen the project, and run your script from top to bottom. Does it work?</p>
+</div>
 </div>
 </div>
 </div>
 </section>
 <section id="resources-for-reproducible-work" class="slide level2 center">
-<h2>Resources for reproducible work</h2>
+<h2>Resources for Reproducible Work</h2>
 <ul>
 <li>Bryan &amp; Hester, <a href="https://rstats.wtf/"><em>What They Forgot to Teach You About R</em></a> on clean workspaces, safe paths, debugging</li>
 <li>Bryan, <a href="https://www.tidyverse.org/blog/2017/12/workflow-vs-script/">“Project-oriented workflow”</a> (tidyverse blog)</li>
@@ -500,7 +515,7 @@ ggplot(diamonds, aes(carat, price)) +
 </section></section>
 <section>
 <section id="deep-dive-into-r-markdown" class="title-slide slide level1 center middle">
-<h1>1.2. Deep-dive into R Markdown</h1>
+<h1>1.2 Deep-dive into R Markdown</h1>
 
 </section>
 <section id="r-markdown-recap" class="slide level2 center">
@@ -509,7 +524,7 @@ ggplot(diamonds, aes(carat, price)) +
 <ul>
 <li>combines R code, using code chunks, and text in a single document</li>
 <li>makes it easy to create reproducible reports, analyses, and presentations</li>
-<li>you might hear about Quarto (with extension <code>.qmd</code>): a newer alternative to R Markdown (if you learn R Markdown, you can quickly adjust to Quarto)</li>
+<li>you might hear about Quarto (with extension <code>.qmd</code>): a newer alternative to R Markdown. If you learn R Markdown, you can quickly adjust to Quarto as they are very similar</li>
 </ul>
 </section>
 <section id="r-markdown-recap-1" class="slide level2 center">
@@ -547,9 +562,9 @@ ggplot(diamonds, aes(carat, price)) +
 </div>
 </div>
 </section>
-<section id="r-markdown-vs-r-script" class="slide level2 center">
-<h2>R Markdown vs R Script</h2>
-<h3 id="when-to-use-a-script-vs.-a-rmd">When to use a script vs.&nbsp;a Rmd</h3>
+<section id="r-script-vs-r-markdown" class="slide level2 center">
+<h2>R Script vs R Markdown</h2>
+<h3 id="when-to-use-an-r-script">When to use an R script:</h3>
 <ul>
 <li><p>When you want to experiment, test functions, debug code</p></li>
 <li><p>When you do not need to communicate output or results to others</p></li>
@@ -571,22 +586,23 @@ ggplot(diamonds, aes(carat, price)) +
 <section id="r-markdown-what-we-learn-today" class="slide level2 center">
 <h2>R Markdown: What We Learn Today</h2>
 <ul>
-<li>How the knitting process works</li>
 <li>Inline code</li>
 <li>Code chunks names</li>
 <li>Code chunks options</li>
 <li>Global options</li>
 <li>New YAML header elements</li>
 </ul>
-</section>
-<section id="r-markdown-the-knitting-process" class="slide level2 center">
-<h2>R Markdown: The Knitting Process</h2>
-<p>When you “knit” your document, the following sequential things happen, as <a href="https://bookdown.org/yihui/rmarkdown-cookbook/rmarkdown-process.html">illustarated here</a></p>
-<ol type="1">
-<li><p>R Markdown sends the <code>.Rmd</code> file to <code>knitr</code> http://yihui.name/knitr/</p></li>
-<li><p>Knitr executes all of the code chunks and creates a new plain Markdown <code>.md</code> file which includes the code and its output</p></li>
-<li><p>This plain Markdown file is then converted by <code>pandoc</code> into any number of output types including html, PDF, Word document, etc.: http://pandoc.org/</p></li>
-</ol>
+<!--
+## R Markdown: The Knitting Process
+
+When you "knit" your document, the following sequential things happen, as [shown here](https://bookdown.org/yihui/rmarkdown-cookbook/rmarkdown-process.html)
+
+1.  R Markdown sends the `.Rmd` file to `knitr` http://yihui.name/knitr/
+
+2.  Knitr executes all of the code chunks and creates a new plain Markdown `.md` file which includes the code and its output
+
+3.  This plain Markdown file is then converted by `pandoc` into any number of output types including html, PDF, Word document, etc.: http://pandoc.org/
+-->
 </section>
 <section id="r-markdown-inline-code---how-it-looks-like-in-your-rmd" class="slide level2 center">
 <h2>R Markdown: Inline Code - How it looks like in your Rmd</h2>
@@ -730,7 +746,7 @@ ggplot(diamonds, aes(carat, price)) +
 </section>
 <section id="r-markdown-more-info-and-tips" class="slide level2 center">
 <h2>R Markdown More Info and Tips</h2>
-<p>For final project (HW5), experiment with a few of the R Markdown options covered in these slides or in <a href="http://r4ds.had.co.nz">R for Data Science 1st Edition</a>:</p>
+<p>For the final project (HW5), experiment with a few of the R Markdown options covered in these slides or in <a href="http://r4ds.had.co.nz">R for Data Science 1st Edition</a>:</p>
 <ul>
 <li>Chapter 27 “R Markdown”</li>
 <li>Chapter 28 “Graphics for communication”</li>
@@ -739,29 +755,38 @@ ggplot(diamonds, aes(carat, price)) +
 </section></section>
 <section>
 <section id="gitgithub-from-the-command-line" class="title-slide slide level1 center middle">
-<h1>1.3. Git/Github from the command line</h1>
+<h1>1.3 Git/Github from the command line</h1>
 
 </section>
 <section id="why" class="slide level2 center">
 <h2>Why</h2>
-<p>So far we have been using</p>
-<p>We can do the same with the command line</p>
+<p>So far, we have used Git through <strong>RStudio’s Git GUI</strong> (a graphical interface).</p>
+<p>We can do exactly the same from the <strong>command line</strong>:</p>
+<ul>
+<li>It works anywhere: in any editor, on servers, or on a computer without RStudio</li>
+<li>It gives you access to every Git feature, not just the buttons in the pane</li>
+<li>It makes error messages easier to read and to search for online</li>
+<li>It’s how most documentation and Stack Overflow answers describe Git</li>
+</ul>
 </section>
 <section id="how-to" class="slide level2 center">
 <h2>How to</h2>
-<p>Slide with side by side comparison</p>
-</section>
-<section id="tutorial" class="slide level2 center">
-<h2>Tutorial</h2>
 <p>Download the <strong>Git/Github from the command line tutorial from <a href="https://drive.google.com/file/d/1cY48ez1rirI4qDhNccWqzisRfAigi4fB/view?usp=sharing">HERE</a></strong></p>
+<p>This is not tested on the exam, but it is a valuable skill for research and industry, where Git is often used without RStudio.</p>
 </section></section>
 <section>
-<section id="exam-2-review" class="title-slide slide level1 center middle">
-<h1>2. Exam 2 Review</h1>
+<section id="exam-2-questions-hw4-review" class="title-slide slide level1 center middle">
+<h1>2. Exam 2 Questions + HW4 Review</h1>
 
 </section>
-<section class="slide level2 center">
-
+<section id="exam-2" class="slide level2 center">
+<h2>Exam 2</h2>
+<ul>
+<li><p>Exam 2 is on Wednesday, 12/2, in class.</p></li>
+<li><p>Similar format as Exam 1</p></li>
+<li><p>It covers material from Lectures 11 to 17.</p></li>
+<li><p>Some questions will draw from HW4.</p></li>
+</ul>
 </section>
 <section id="to-print-these-slides-as-pdf" class="slide level2 center">
 <h2>To print these slides as pdf</h2>

@@ -102,14 +102,14 @@
     "href": "lectures/17-home.html",
     "title": "Lecture 17: Reproducible Workflow; Exam Review",
     "section": "",
-    "text": "Date: November 30, 2026\nTopics: Reproducible Workflow; Exam Review\nSlides: To be posted before class\nCode: To be posted before class"
+    "text": "Date: November 30, 2026\nTopics: Reproducible Workflow; Exam Review\nSlides: View Slides\nCode: usethis::use_course(\"css-materials/deep-dive-reproducible-git-rmd\")"
   },
   {
     "objectID": "lectures/17-home.html#info-and-materials",
     "href": "lectures/17-home.html#info-and-materials",
     "title": "Lecture 17: Reproducible Workflow; Exam Review",
     "section": "",
-    "text": "Date: November 30, 2026\nTopics: Reproducible Workflow; Exam Review\nSlides: To be posted before class\nCode: To be posted before class"
+    "text": "Date: November 30, 2026\nTopics: Reproducible Workflow; Exam Review\nSlides: View Slides\nCode: usethis::use_course(\"css-materials/deep-dive-reproducible-git-rmd\")"
   },
   {
     "objectID": "lectures/16-home.html",
@@ -3973,14 +3973,14 @@
     "href": "lectures/17-slides.html#main-idea-reproducibilty",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Main Idea: Reproducibilty",
-    "text": "Main Idea: Reproducibilty\nReproducibility means that you, or anyone else, can re-run your analysis from scratch and get the same results!"
+    "text": "Main Idea: Reproducibilty\n\nReproducibility means that you, or anyone else, can re-run your analysis from scratch and get the same results"
   },
   {
     "objectID": "lectures/17-slides.html#tip-1-start-every-session-with-a-clean-empty-workspace",
     "href": "lectures/17-slides.html#tip-1-start-every-session-with-a-clean-empty-workspace",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 1: Start every session with a clean, empty workspace",
-    "text": "Tip 1: Start every session with a clean, empty workspace\nWhen you run an R session, your workspace includes everything created during that session:\n\npackages you loaded with library()\nall user-created objects (data, vectors, functions, models, …)\n\nBy default, R offers to save this workspace when you quit and restore it when you return. This is convenient in the short run, but not in the long run."
+    "text": "Tip 1: Start every session with a clean, empty workspace\nWhen you run an R session, your workspace includes everything created during that session:\n\npackages you loaded with library()\nall user-created objects (data, vectors, functions, etc.)\n\nBy default, R offers to save this workspace when you quit and to restore it when you return. This is convenient in the short run, but not in the long run."
   },
   {
     "objectID": "lectures/17-slides.html#tip-1-how",
@@ -4001,42 +4001,42 @@
     "href": "lectures/17-slides.html#tip-2-use-a-project-based-workflow-and-relative-paths",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 2: Use a project-based workflow and relative paths",
-    "text": "Tip 2: Use a project-based workflow and relative paths\nIn this class, we use a project-based workflow by creating an .Rproj file in every repo! Value of this approach:\n\nkeeps all files for one project together in one folder\nsets the working directory automatically, so relative paths just work\nlets you switch between projects (or open several) without confusion\n\n\n\n\n\n\n\nNote\n\n\nIf you complete HW5, remember to create .Rproj file in your repo: see these slides from Lecture 10."
+    "text": "Tip 2: Use a project-based workflow and relative paths\nIn this class, we use a project-based workflow by creating an .Rproj file in every repo. Advantages:\n\nkeeps all files for one project together, in one folder\nsets the working directory automatically, so relative paths just work\nlets you switch between projects or open several, simply by clicking on the .Rproj file\n\n\n\n\n\n\n\nNote\n\n\nFor HW5, remember to create .Rproj file in your repo. See Lecture 10 slides for more."
   },
   {
     "objectID": "lectures/17-slides.html#tip-2-use-a-project-based-workflow-and-relative-paths-1",
     "href": "lectures/17-slides.html#tip-2-use-a-project-based-workflow-and-relative-paths-1",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 2: Use a project-based workflow and relative paths",
-    "text": "Tip 2: Use a project-based workflow and relative paths\nAvoid this pattern:\n# fragile: works only on this computer, only today\nsetwd(\"/Users/sabrina/Documents/css/hw5/data\")\ndf &lt;- read_csv(\"survey.csv\")\nAn absolute path or a path hard-wired like this example will not work on anyone else’s computer, or on yours a year from now.\nRely on the project root using the .Rproj folders. For more tips, explore the here package builds paths from the top-level project folder, no matter which script or subfolder you are in."
+    "text": "Tip 2: Use a project-based workflow and relative paths\nAvoid this habit:\nsetwd(\"/Users/sabrina/Documents/css/hw5/data\")\ndf &lt;- read_csv(\"survey.csv\")\nAn absolute path or a path hard-wired like in this example WILL NOT work on anyone else’s computer, or on yours if you move things around!\nRely on the project root using the .Rproj folders instead,"
   },
   {
     "objectID": "lectures/17-slides.html#tip-3-treat-raw-data-as-read-only",
     "href": "lectures/17-slides.html#tip-3-treat-raw-data-as-read-only",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 3: Treat raw data as read-only",
-    "text": "Tip 3: Treat raw data as read-only\nYour raw data files are your starting point: never edit them by hand, and never let a script overwrite them.\n\nkeep raw files in their own folder (e.g., data/raw/) and treat it as untouchable\ndo all cleaning in a script, so every change is recorded and repeatable\nsave cleaned/processed versions to a separate folder (e.g., data/processed/)\n\n\n\n\n\n\n\nTest\n\n\nIf you deleted everything in data/processed/, could you regenerate it by re-running your scripts on the raw data? If yes, your pipeline is reproducible. See Wilson et al. (2017), Good Enough Practices in Scientific Computing"
+    "text": "Tip 3: Treat raw data as read-only\nYour raw data files are your starting point: never edit them by hand, and never let a script overwrite them.\n\nkeep raw files in their own folder (e.g., data/raw/)\ndo all cleaning in a script, so every change is recorded and repeatable\nsave cleaned/processed versions to a separate folder (e.g., data/processed/)"
   },
   {
     "objectID": "lectures/17-slides.html#tip-4-build-debugging-skills",
     "href": "lectures/17-slides.html#tip-4-build-debugging-skills",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 4: Build debugging skills",
-    "text": "Tip 4: Build debugging skills\nWhat debugging tips have you learned so far from working in R?\nPlease share your answer here"
+    "text": "Tip 4: Build debugging skills\nWhat debugging tips have you learned so far from working in R?\nPlease share them here"
   },
   {
     "objectID": "lectures/17-slides.html#tip-4-build-debugging-skills-1",
     "href": "lectures/17-slides.html#tip-4-build-debugging-skills-1",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 4: Build debugging skills",
-    "text": "Tip 4: Build debugging skills\nWe can think about degugging as a process…\nStep 1. Realize that you have a bug:\n\na bug can be syntactic (like a typo)\nor conceptual (a misunderstanding of R’s rules)"
+    "text": "Tip 4: Build debugging skills\nWe can think about degugging as a process in steps: realize that you have a bug, find it, and fix it!\nFor more see “Debugging R code” from What They Forgot to Teach You About R"
   },
   {
     "objectID": "lectures/17-slides.html#tip-4-build-debugging-skills-2",
     "href": "lectures/17-slides.html#tip-4-build-debugging-skills-2",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 4: Build debugging skills",
-    "text": "Tip 4: Build debugging skills\nStep 2. Figure out where it is:\n\nread your code out loud\nuse print() statements to check each line\nuse class() to check the data structure you are working with\nrun one piece of code at a time\nif it comes from misuse of a specific function, check its documentation with ?function_name\nask AI to identify it and explain why\ntake a break!\n\nStep 3. Fix it!\nThen re-run the whole script in a fresh session to confirm\nMore in “Debugging R code” from What They Forgot to Teach You About R"
+    "text": "Tip 4: Build debugging skills\nStep 1. Realize that you have a bug:\n\na bug can be syntactic (like a typo)\nor conceptual (a misunderstanding of R’s rules)"
   },
   {
     "objectID": "lectures/17-slides.html#tip-5-read-and-understand-what-r-tells-you",
@@ -4057,7 +4057,7 @@
     "href": "lectures/17-slides.html#tip-6-restart-r-often-session-restart-r",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Tip 6: Restart R often (Session → Restart R)",
-    "text": "Tip 6: Restart R often (Session → Restart R)\nStuck with a bug, but you’re 100% sure the code is correct? Restart R:\n\nMore reliable than rm(list = ls()) or the broom icon. Those only delete user objects; packages you loaded, options you changed, and other session state all survive invisibly\nrestarting keeps RStudio open but clears everything underneath, giving you a truly clean session\nif your script still works after a restart, run top to bottom, that’s evidence it is reproducible\n\n\n\n\n\n\n\nNote\n\n\nRestart early, restart often. If restarting feels costly, that is a sign your workflow depends on hidden state, exactly what Tips 1 and 2 prevent."
+    "text": "Tip 6: Restart R often (Session → Restart R)\nStuck with a bug, but you’re 100% sure the code is correct? Try restarting R!\n\nMore reliable than rm(list = ls()) or the broom icon. Those only delete user objects; packages you loaded, options you changed, and other session state all survive invisibly\nIt keeps RStudio open but clears everything underneath, giving you a truly clean session\nIf your script still works after a restart, run top to bottom rather than line by line\n\n\n\n\n\n\n\nNote\n\n\nRestart early, restart often. If restarting feels costly, that is a sign your workflow depends on hidden state, exactly what Tips 1 and 2 prevent."
   },
   {
     "objectID": "lectures/17-slides.html#tip-7-use-code-auto-formatting-in-rstudio",
@@ -4077,15 +4077,15 @@
     "objectID": "lectures/17-slides.html#resources-for-reproducible-work",
     "href": "lectures/17-slides.html#resources-for-reproducible-work",
     "title": "Computing for the Social Sciences: Lecture 17",
-    "section": "Resources for reproducible work",
-    "text": "Resources for reproducible work\n\nBryan & Hester, What They Forgot to Teach You About R on clean workspaces, safe paths, debugging\nBryan, “Project-oriented workflow” (tidyverse blog)\nWickham, Çetinkaya-Rundel & Grolemund, R for Data Science, “Workflow: scripts and projects”\nWilson et al. (2017), Good Enough Practices in Scientific Computing, for general tips on the topic of reproducibility\nThe here and styler packages"
+    "section": "Resources for Reproducible Work",
+    "text": "Resources for Reproducible Work\n\nBryan & Hester, What They Forgot to Teach You About R on clean workspaces, safe paths, debugging\nBryan, “Project-oriented workflow” (tidyverse blog)\nWickham, Çetinkaya-Rundel & Grolemund, R for Data Science, “Workflow: scripts and projects”\nWilson et al. (2017), Good Enough Practices in Scientific Computing, for general tips on the topic of reproducibility\nThe here and styler packages"
   },
   {
     "objectID": "lectures/17-slides.html#r-markdown-recap",
     "href": "lectures/17-slides.html#r-markdown-recap",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "R Markdown Recap",
-    "text": "R Markdown Recap\nR Markdown is a file format (with extension .Rmd) that:\n\ncombines R code, using code chunks, and text in a single document\nmakes it easy to create reproducible reports, analyses, and presentations\nyou might hear about Quarto (with extension .qmd): a newer alternative to R Markdown (if you learn R Markdown, you can quickly adjust to Quarto)"
+    "text": "R Markdown Recap\nR Markdown is a file format (with extension .Rmd) that:\n\ncombines R code, using code chunks, and text in a single document\nmakes it easy to create reproducible reports, analyses, and presentations\nyou might hear about Quarto (with extension .qmd): a newer alternative to R Markdown. If you learn R Markdown, you can quickly adjust to Quarto as they are very similar"
   },
   {
     "objectID": "lectures/17-slides.html#r-markdown-recap-1",
@@ -4113,7 +4113,7 @@
     "href": "lectures/17-slides.html#r-markdown-what-we-learn-today",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "R Markdown: What We Learn Today",
-    "text": "R Markdown: What We Learn Today\n\nHow the knitting process works\nInline code\nCode chunks names\nCode chunks options\nGlobal options\nNew YAML header elements"
+    "text": "R Markdown: What We Learn Today\n\nInline code\nCode chunks names\nCode chunks options\nGlobal options\nNew YAML header elements"
   },
   {
     "objectID": "lectures/17-slides.html#r-markdown-the-knitting-process",
@@ -4218,21 +4218,21 @@
     "href": "lectures/17-slides.html#r-markdown-more-info-and-tips",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "R Markdown More Info and Tips",
-    "text": "R Markdown More Info and Tips\nFor final project (HW5), experiment with a few of the R Markdown options covered in these slides or in R for Data Science 1st Edition:\n\nChapter 27 “R Markdown”\nChapter 28 “Graphics for communication”\nChapter 29 “R Markdown formats”"
+    "text": "R Markdown More Info and Tips\nFor the final project (HW5), experiment with a few of the R Markdown options covered in these slides or in R for Data Science 1st Edition:\n\nChapter 27 “R Markdown”\nChapter 28 “Graphics for communication”\nChapter 29 “R Markdown formats”"
   },
   {
     "objectID": "lectures/17-slides.html#why",
     "href": "lectures/17-slides.html#why",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Why",
-    "text": "Why\nSo far we have been using\nWe can do the same with the command line"
+    "text": "Why\nSo far, we have used Git through RStudio’s Git GUI (a graphical interface).\nWe can do exactly the same from the command line:\n\nIt works anywhere: in any editor, on servers, or on a computer without RStudio\nIt gives you access to every Git feature, not just the buttons in the pane\nIt makes error messages easier to read and to search for online\nIt’s how most documentation and Stack Overflow answers describe Git"
   },
   {
     "objectID": "lectures/17-slides.html#how-to",
     "href": "lectures/17-slides.html#how-to",
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "How to",
-    "text": "How to\nSlide with side by side comparison"
+    "text": "How to\nDownload the Git/Github from the command line tutorial from HERE\nThis is not tested on the exam, but it is a valuable skill for research and industry, where Git is often used without RStudio."
   },
   {
     "objectID": "lectures/17-slides.html#tutorial",
@@ -4702,5 +4702,47 @@
     "title": "Optional Oral Exam: Guidelines",
     "section": "Evaluation",
     "text": "Evaluation\nYou will be evaluated using the rubric (use UChicago account to access it), which assesses the accuracy of your answers, the clarity of your explanations, and your ability to connect your work to concepts from the course. Approved accommodations apply to the oral exam as appropriate.\nAdjusted scores will be posted at the end of Week 10, once all oral exams are complete. Completed rubrics are not shared automatically, but you are welcome to email the instructor to request yours."
+  },
+  {
+    "objectID": "lectures/17-slides.html#tip-2-use-a-project-based-workflow-and-relative-paths-2",
+    "href": "lectures/17-slides.html#tip-2-use-a-project-based-workflow-and-relative-paths-2",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "Tip 2: Use a project-based workflow and relative paths",
+    "text": "Tip 2: Use a project-based workflow and relative paths\nFor more advanced options:\nExplore here package to build paths from the top-level project folder, no matter which script or subfolder you are in."
+  },
+  {
+    "objectID": "lectures/17-slides.html#tip-3-treat-raw-data-as-read-only-1",
+    "href": "lectures/17-slides.html#tip-3-treat-raw-data-as-read-only-1",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "Tip 3: Treat raw data as read-only",
+    "text": "Tip 3: Treat raw data as read-only\n\n\n\n\n\n\nReproduciblity Test\n\n\nIf you deleted everything in data/processed/, could you regenerate it by re-running your scripts on the raw data? If yes, your pipeline is reproducible.\nSee Wilson et al. (2017), Good Enough Practices in Scientific Computing for more tips."
+  },
+  {
+    "objectID": "lectures/17-slides.html#tip-4-build-debugging-skills-3",
+    "href": "lectures/17-slides.html#tip-4-build-debugging-skills-3",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "Tip 4: Build debugging skills",
+    "text": "Tip 4: Build debugging skills\nStep 2. Figure out where it is:\n\nread your code out loud\nuse print() statements to check each line\nuse class() to check the data structure you are working with\nrun one piece of code at a time\nif it comes from misuse of a specific function, check its documentation with ?function_name\nask AI to identify it and explain why\ntake a break!\n\nStep 3. Fix it!\nThen re-run the whole script in a fresh session to confirm"
+  },
+  {
+    "objectID": "lectures/17-slides.html#recap-key-habits-for-reproducible-work",
+    "href": "lectures/17-slides.html#recap-key-habits-for-reproducible-work",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "Recap: Key Habits for Reproducible Work",
+    "text": "Recap: Key Habits for Reproducible Work\n\nStart every session with a clean, empty workspace\nUse a project-based workflow (.Rproj in every repo)\nTreat raw data as read-only; clean it with scripts\nBuild debugging skills\nDistinguish errors, warnings, and messages\nRestart R often\nAuto-format your code\n\n\n\n\n\n\n\n\nFinal Test\n\n\nClose R, reopen the project, and run your script from top to bottom. Does it work?"
+  },
+  {
+    "objectID": "lectures/17-slides.html#r-script-vs-r-markdown",
+    "href": "lectures/17-slides.html#r-script-vs-r-markdown",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "R Script vs R Markdown",
+    "text": "R Script vs R Markdown\nWhen to use an R script:\n\nWhen you want to experiment, test functions, debug code\nWhen you do not need to communicate output or results to others\nFor scripts that need to run top-to-bottom without narrative\nFor larger projects where you could have some code in R scripts (e.g., data cleaning, analysis pipelines, tests, etc.), and others (e.g., the final-narrated versions) in a Rmd file"
+  },
+  {
+    "objectID": "lectures/17-slides.html#exam-2",
+    "href": "lectures/17-slides.html#exam-2",
+    "title": "Computing for the Social Sciences: Lecture 17",
+    "section": "Exam 2",
+    "text": "Exam 2\n\nExam 2 is on Wednesday, 12/2, in class.\nSimilar format as Exam 1\nIt covers material from Lectures 11 to 17.\nSome questions will draw from HW4."
   }
 ]
