@@ -185,7 +185,9 @@ You’re welcome to propose a small variation on this project, as long as the co
 
 When we meet, we’ll check that your idea matches the project’s learning goals and your current skills. If it’s a big leap, like doing machine learning with no prior background, we’ll adjust it into something challenging but achievable.
 
-A few things are required for everyone (your README, repo organization, code that you wrote and understand, and some descriptive statistics and plots). Other parts, like the number of plots or how detailed your descriptive statistics are, can be swapped for equivalent work. If we haven’t agreed on a plan, your project should fully meet the guidelines
+A few things are required for everyone (your README, repo organization, code that you wrote and understand, and some descriptive statistics and plots). Other parts, like the number of plots or how detailed your descriptive statistics should be, can be swapped for equivalent work. 
+
+If we haven’t agreed on a plan (you have not sent a proposal and you have not met with me) your project should follow the guidelines without modifications.
 
 <!--
 
