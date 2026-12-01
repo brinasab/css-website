@@ -114,21 +114,34 @@ This course has a strong coding component, so the quality and organization of yo
 
 Your repository must include a `README.md` file containing the following information, formatted **using Markdown syntax** (e.g., use headers, lists, and bold text as appropriate):
 
--   **Purpose of the repository:** About 3-4 bullet points on what your project is about such as topic, data source, and sample size.
+-   **Purpose of the repository:** About 3-4 bullet points on what your project is about such as topic, data source, and sample size. Keep this coincise and easy to skim
 
--   **List of files:** All R scripts and `.Rmd` files in the repo, organized similarly to this example (use your own file names, and add or remove files as needed):
+-   **List of files:** All R scripts and `.Rmd` files in the repo, organized similarly to these examples (use your own file names, and add or remove files as needed, every project will be slighly different):
 
+Example if you have multiple scripts:
 ```
 my-project/
 ├── README.md
 ├── data/
-│   └── survey.csv
+│   └── survey_raw.csv
+|   └── survey_clean.csv
 ├── scripts/
-│   ├── 01_clean_data.R
+│   ├── 01_cleaning.R
 │   ├── 02_descriptive.R
-│   └── 03_make_plots.Rmd
+│   └── 03_plots.Rmd
 └── report.Rmd
 ```
+
+Example if you only have one Rmd file:
+```
+my-project/
+├── README.md
+├── data/
+│   └── survey_raw.csv
+|   └── survey_clean.csv
+└── report.Rmd
+```
+
 
 -   **Required packages:** Any non-basic packages needed to run your code (no need to list `tidyverse` or `rmarkdown`).
 

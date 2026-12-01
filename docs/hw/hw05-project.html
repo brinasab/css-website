@@ -305,17 +305,26 @@ Note
 <h3 class="anchored" data-anchor-id="repo-and-readme.md-instructions">3. Repo and <code>README.md</code> Instructions</h3>
 <p>Your repository must include a <code>README.md</code> file containing the following information, formatted <strong>using Markdown syntax</strong> (e.g., use headers, lists, and bold text as appropriate):</p>
 <ul>
-<li><p><strong>Purpose of the repository:</strong> About 3-4 bullet points on what your project is about such as topic, data source, and sample size.</p></li>
-<li><p><strong>List of files:</strong> All R scripts and <code>.Rmd</code> files in the repo, organized similarly to this example (use your own file names, and add or remove files as needed):</p></li>
+<li><p><strong>Purpose of the repository:</strong> About 3-4 bullet points on what your project is about such as topic, data source, and sample size. Keep this coincise and easy to skim</p></li>
+<li><p><strong>List of files:</strong> All R scripts and <code>.Rmd</code> files in the repo, organized similarly to these examples (use your own file names, and add or remove files as needed, every project will be slighly different):</p></li>
 </ul>
+<p>Example if you have multiple scripts:</p>
 <pre><code>my-project/
 ├── README.md
 ├── data/
-│   └── survey.csv
+│   └── survey_raw.csv
+|   └── survey_clean.csv
 ├── scripts/
-│   ├── 01_clean_data.R
+│   ├── 01_cleaning.R
 │   ├── 02_descriptive.R
-│   └── 03_make_plots.Rmd
+│   └── 03_plots.Rmd
+└── report.Rmd</code></pre>
+<p>Example if you only have one Rmd file:</p>
+<pre><code>my-project/
+├── README.md
+├── data/
+│   └── survey_raw.csv
+|   └── survey_clean.csv
 └── report.Rmd</code></pre>
 <ul>
 <li><p><strong>Required packages:</strong> Any non-basic packages needed to run your code (no need to list <code>tidyverse</code> or <code>rmarkdown</code>).</p></li>
