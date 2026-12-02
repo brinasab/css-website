@@ -2818,14 +2818,14 @@
     "href": "lectures/18-home.html",
     "title": "Lecture 18: Exam 2",
     "section": "",
-    "text": "Date: December 2, 2026\nTopics: Exam 2\nSlides: To be posted before class\nCode: To be posted before class"
+    "text": "Date: December 2, 2026\nTopics: Exam 2\nSlides: View Slides\nCode: No code for today"
   },
   {
     "objectID": "lectures/18-home.html#info-and-materials",
     "href": "lectures/18-home.html#info-and-materials",
     "title": "Lecture 18: Exam 2",
     "section": "",
-    "text": "Date: December 2, 2026\nTopics: Exam 2\nSlides: To be posted before class\nCode: To be posted before class"
+    "text": "Date: December 2, 2026\nTopics: Exam 2\nSlides: View Slides\nCode: No code for today"
   },
   {
     "objectID": "lectures/18-home.html#learning-objectives",
@@ -3476,7 +3476,7 @@
     "href": "lectures/14-slides.html#automate-the-same-task-with-a-loop",
     "title": "Computing for the Social Sciences: Lecture 14",
     "section": "Automate the same task with a loop",
-    "text": "Automate the same task with a loop\nFirst, initialize an empty vector to store the results.\nSecond, use a for loop to calculate the mean of each (numeric) column of this dataframe:\n\noutput &lt;- vector(mode = \"double\", length = ncol(penguins))\n\nfor (i in seq_along(penguins)) {\n  #print(i)\n  #print(penguins[i])\n  output[i] &lt;- mean(penguins[[i]], na.rm = TRUE)\n}\n\noutput\n\nLet’s examine this code…\n\ni will index each column\noutput[i] saves the results in the output vector at the correct position\npenguins[[i]] ` pulls out the column’s values as a plain vector"
+    "text": "Automate the same task with a loop\nFirst, initialize an empty vector to store the results.\nSecond, use a for loop to calculate the mean of each (numeric) column of this dataframe:\n\noutput &lt;- vector(mode = \"double\", length = ncol(penguins))\n\nfor (i in seq_along(penguins)) {\n  #print(i)\n  #print(penguins[i])\n  #print(penguins[[i]])\n  output[i] &lt;- mean(penguins[[i]], na.rm = TRUE)\n}\n\noutput\n\nLet’s examine this code…\n\ni will index each column\noutput[i] saves the results in the output vector at the correct position\npenguins[[i]] ` pulls out the column’s values as a plain vector"
   },
   {
     "objectID": "lectures/14-slides.html#why-outputi-and-penguinsi",
@@ -4744,5 +4744,12 @@
     "title": "Computing for the Social Sciences: Lecture 17",
     "section": "Exam 2",
     "text": "Exam 2\n\nExam 2 is on Wednesday, 12/2, in class.\nSimilar format as Exam 1\nIt covers material from Lectures 11 to 17.\nSome questions will draw from HW4."
+  },
+  {
+    "objectID": "lectures/18-slides.html#exam-grades",
+    "href": "lectures/18-slides.html#exam-grades",
+    "title": "Computing for the Social Sciences: Lecture 18",
+    "section": "Exam Grades",
+    "text": "Exam Grades\n\nGrades will be posted before the Oral Exam starts\nYou won’t see feedback or correct answers after submitting, but you are welcome, and encouraged, to go through the exam with us in OHs or by appointment (starting today!)\n\nGood luck!"
   }
 ]

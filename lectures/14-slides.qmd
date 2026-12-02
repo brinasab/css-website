@@ -677,6 +677,7 @@ output <- vector(mode = "double", length = ncol(penguins))
 for (i in seq_along(penguins)) {
   #print(i)
   #print(penguins[i])
+  #print(penguins[[i]])
   output[i] <- mean(penguins[[i]], na.rm = TRUE)
 }
 

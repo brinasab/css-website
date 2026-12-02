@@ -224,7 +224,7 @@ Sabrina Nardin, Fall 2026
 
 ::: {.content-hidden}
 -->
-<p><span style="font-size: 0.8em; color: #666;"> <em>Slides last updated on <strong>November 11, 2026</strong>. Slides authored by Sabrina Nardin. AI used to polish slides style and fix typos.</em> </span></p>
+<p><span style="font-size: 0.8em; color: #666;"> <em>Slides last updated on <strong>December 01, 2026</strong>. Slides authored by Sabrina Nardin. AI used to polish slides style and fix typos.</em> </span></p>
 <!--
 Added a few slides that show the differences of looping over indexes or looping over elements and 
 teach that concept form the slides; then leave the in-class demo code with the key and let students explore it in team and go around for questions. Total time 10 min slides and 10 go over code + 5 review
@@ -853,10 +853,11 @@ mean(penguins_clean$body_mass_g)
 <span id="cb20-3"><a></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="fu">seq_along</span>(penguins)) {</span>
 <span id="cb20-4"><a></a>  <span class="co">#print(i)</span></span>
 <span id="cb20-5"><a></a>  <span class="co">#print(penguins[i])</span></span>
-<span id="cb20-6"><a></a>  output[i] <span class="ot">&lt;-</span> <span class="fu">mean</span>(penguins[[i]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb20-7"><a></a>}</span>
-<span id="cb20-8"><a></a></span>
-<span id="cb20-9"><a></a>output</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb20-6"><a></a>  <span class="co">#print(penguins[[i]])</span></span>
+<span id="cb20-7"><a></a>  output[i] <span class="ot">&lt;-</span> <span class="fu">mean</span>(penguins[[i]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb20-8"><a></a>}</span>
+<span id="cb20-9"><a></a></span>
+<span id="cb20-10"><a></a>output</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Let’s examine this code…</p>
 <ul>
