@@ -70,7 +70,7 @@ Make sure you can **explain your code out loud** in your own words and connect i
 
 ## How the Grade Adjustment Works
 
-The oral exam can add up to 10% of the selected assessment's total points: **up to 1.8 points on an exam (out of 18) or up to 1.5 points on a take-home assignment (out of 15)**. The points added equal your oral exam score multiplied by that maximum. For example, an 80% oral exam score adds 1.44 points to an exam or 1.2 points to an assignment. Because the adjustment is a fixed share of each assessment's value, exams and assignments are treated the same way; exams can gain more raw points only because they are worth more and cover more content.
+The oral exam can add up to 10% of the selected assessment's total points: **up to 1.8 points on an exam (out of 18) or up to 1.5 points on a take-home assignment (out of 15)**. The points added equal your oral exam score multiplied by that maximum. Because the adjustment is a fixed share of each assessment's value, exams and assignments are treated the same way; exams can gain more raw points only because they are worth more and cover more content.
 
 A score of **70% or higher on the oral exam is required** for any adjustment. The oral exam cannot lower your grade, and the adjusted grade cannot exceed 100% (unused points do not carry over as extra credit).
 
@@ -81,7 +81,7 @@ Examples:
 - A **14.25/15 (95%)** assignment becomes **15/15 (100%)** with a **100%** oral exam score, since the adjusted grade is capped at 100%.
 - With an oral exam score **below 70%**, the original grade stays the same.
 
-*Updated on 12/7/2026: As stated in the syllabus, exams are out of 18 points, not 20, so the maximum adjustment on an exam is 1.8 points, not 2. Assignment numbers are unchanged.*
+*Updated on 12/7/2026: As stated in the syllabus, exams are out of 18 points, not 20, so the maximum adjustment on an exam is 1.8 points, not 2.*
 
 ## Evaluation
 
